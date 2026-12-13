@@ -18,14 +18,14 @@ Do not introduce CLI frameworks, interactive prompt frameworks, logging framewor
 
 Read relevant files from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/1d525076719fd70bad64fe46b310c80ab00f9024/skills), not the entire catalog. Each skill starts at `skills/<name>/SKILL.md`; follow only pertinent local references. For ChatGPT and other connector-based agents, reading these files is sufficient familiarization, not native activation. For filesystem agents, use a verified installed copy of that revision or read the source directly. No skill installer, additional package or network access is mandatory for ordinary local work.
 
-| Task | Relevant skills |
-| --- | --- |
-| Architecture, interfaces and naming | software-design |
-| Runtime behavior, type modeling, safety | javascript, typescript, code-safety |
-| Comments, JSDoc and examples | code-documentation |
-| Behavior changes, defects and review | testing, refactoring, debugging, code-review |
-| Project setup, dependency changes and automation | project-setup, dependency-management, ci-cd |
-| Git, worktrees, PRs | git-commit, git-worktree, pull-request |
+| Task                                             | Relevant skills                              |
+| ------------------------------------------------ | -------------------------------------------- |
+| Architecture, interfaces and naming              | software-design                              |
+| Runtime behavior, type modeling, safety          | javascript, typescript, code-safety          |
+| Comments, JSDoc and examples                     | code-documentation                           |
+| Behavior changes, defects and review             | testing, refactoring, debugging, code-review |
+| Project setup, dependency changes and automation | project-setup, dependency-management, ci-cd  |
+| Git, worktrees, PRs                              | git-commit, git-worktree, pull-request       |
 
 This pilot consolidates local duplication and introduces pinned Skills references; it does not complete the shared-policy authority transition. Until acceptance, the [pinned Handbook baseline](https://github.com/blazeshomida/handbook/tree/4d7eac23e1d3c2105b55efc93b594095e7638f08) remains authoritative for applicable legacy standards subject to explicit local overrides. In particular, do not adopt candidate commit-parser or versioning changes as automation policy. If shared guidance cannot be read, follow these offline essentials and report material gaps; do not invent missing requirements. Keep references private when required by repository access policy.
 
@@ -50,17 +50,17 @@ Use cohesive PRs and meaningful commits, with scoped titles `tag(scope): gitmoji
 
 Use Vite+ and existing package scripts; `vpr` is shorthand for `vp run`.
 
-| Task | Command |
-| --- | --- |
-| Install | `vp install` |
-| Run fixture | `vpr dev` |
-| Run with arguments | `vpr dev -- --name Blaze` |
-| Format | `vpr fmt` |
-| Lint | `vpr lint` |
-| Format/lint/type check | `vpr check` |
-| Tests | `vpr test` |
-| Package | `vpr pack` |
-| Full readiness | `vpr ready` |
+| Task                   | Command                   |
+| ---------------------- | ------------------------- |
+| Install                | `vp install`              |
+| Run fixture            | `vpr dev`                 |
+| Run with arguments     | `vpr dev -- --name Blaze` |
+| Format                 | `vpr fmt`                 |
+| Lint                   | `vpr lint`                |
+| Format/lint/type check | `vpr check`               |
+| Tests                  | `vpr test`                |
+| Package                | `vpr pack`                |
+| Full readiness         | `vpr ready`               |
 
 For most changes run `vpr fmt` and `vpr ready`; for source behavior run focused `vpr test` as appropriate before readiness. For type/lint, package task or CI changes run readiness. For documentation-only changes run `vpr fmt` and inspect the diff. Do not claim a check passed if it was skipped, unavailable or blocked.
 
