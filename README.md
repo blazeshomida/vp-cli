@@ -14,7 +14,7 @@ When using this template for a real CLI or package project:
 - [ ] Replace the starter `src/index.test.ts` test.
 - [ ] Replace the starter `src/cli` fixture.
 - [ ] Decide whether the package should expose library exports, CLI binaries, or both.
-- [ ] Add `exports`, `bin`, `files`, and publishing metadata when the package shape is known.
+- [ ] Review the existing `exports`; add or change `bin`, `files`, and publishing metadata only when the package shape requires them.
 - [ ] Update GitHub workflow names or paths if the project layout changes.
 - [ ] Set up GitHub branch protection rules for `main` and require the Ready workflow before merging.
 - [ ] Update issue templates if the project needs different planning prompts.
@@ -194,7 +194,7 @@ Rules:
 - `_*.ts` files are private to the vertical.
 - `_*/` folders are private implementation folders.
 - Do not import from another vertical's `_` files.
-- Promote code to shared only after at least two real call sites need it.
+- Promote code to shared only after at least two real call sites need the same contract; similar syntax alone is insufficient.
 - Shared code should have a clear name and ownership.
 - Avoid vague dumping grounds like `utils`.
 - Keep tests near the code they verify.
@@ -481,10 +481,8 @@ AGENTS.md
 
 Use `AGENTS.md` to keep coding agents aligned with this template's boundaries, commands, verification expectations, and release workflow.
 
-## Handbook References
+## Shared engineering guidance
 
-This template follows Blaze's engineering handbook:
+[AGENTS.md](AGENTS.md) identifies the reviewed [Skills catalog](https://github.com/blazeshomida/skills/tree/1d525076719fd70bad64fe46b310c80ab00f9024/skills), relevant skill names, local requirements and offline essentials. Read the relevant source files directly or use a verified installed copy; installing a skill CLI is not required.
 
-- [Handbook](https://github.com/blazeshomida/handbook)
-- [Standards](https://github.com/blazeshomida/handbook/tree/main/standards)
-- [Templates](https://github.com/blazeshomida/handbook/tree/main/templates)
+This is a migration pilot. Applicable [pinned Handbook standards](https://github.com/blazeshomida/handbook/tree/4d7eac23e1d3c2105b55efc93b594095e7638f08/standards) remain authoritative until the shared-policy transition is accepted.
