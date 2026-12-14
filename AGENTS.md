@@ -14,9 +14,9 @@ Keep the existing exports (`.`, `./cli`, `./package.json`) and private package s
 
 Do not introduce CLI frameworks, interactive prompt frameworks, logging frameworks, config formats, runtime schema-validation dependencies, styled terminal output, shell completion, install scripts, telemetry, auth, release/changelog automation, Changesets or npm publication into the starter without explicit scope. Keep the Node built-in `parseArgs`, `process.argv`, `console.log` and `tsx` fixture replaceable. Add command routing only once a generated project needs multiple real commands.
 
-## Shared guidance — migration pilot
+## Shared guidance
 
-Read relevant files from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/1d525076719fd70bad64fe46b310c80ab00f9024/skills), not the entire catalog. Each skill starts at `skills/<name>/SKILL.md`; follow only pertinent local references. For ChatGPT and other connector-based agents, reading these files is sufficient familiarization, not native activation. For filesystem agents, use a verified installed copy of that revision or read the source directly. No skill installer, additional package or network access is mandatory for ordinary local work.
+Read relevant files from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/1268008a2dbf7adb23b33672825ab3c1d9b71afe/skills), not the entire catalog. Each skill starts at `skills/<name>/SKILL.md`; follow only pertinent local references. For ChatGPT and other connector-based agents, reading these files is sufficient familiarization, not native activation. For filesystem agents, use a verified installed copy of that revision or read the source directly. No skill installer, additional package or network access is mandatory for ordinary local work.
 
 | Task                                             | Relevant skills                              |
 | ------------------------------------------------ | -------------------------------------------- |
@@ -27,7 +27,7 @@ Read relevant files from [Skills at the reviewed revision](https://github.com/bl
 | Project setup, dependency changes and automation | project-setup, dependency-management, ci-cd  |
 | Git, worktrees, PRs                              | git-commit, git-worktree, pull-request       |
 
-This pilot consolidates local duplication and introduces pinned Skills references; it does not complete the shared-policy authority transition. Until acceptance, the [pinned Handbook baseline](https://github.com/blazeshomida/handbook/tree/4d7eac23e1d3c2105b55efc93b594095e7638f08) remains authoritative for applicable legacy standards subject to explicit local overrides. In particular, do not adopt candidate commit-parser or versioning changes as automation policy. If shared guidance cannot be read, follow these offline essentials and report material gaps; do not invent missing requirements. Keep references private when required by repository access policy.
+Skills is the canonical reusable reference for the [accepted reference-policy scope](https://github.com/blazeshomida/skills/blob/1268008a2dbf7adb23b33672825ab3c1d9b71afe/docs/migration/2026-12-14-authority-transition.md) approved on December 14, 2026. Read this scope at the pinned revision; local requirements, explicit exceptions, existing release engines and actual verification/authorization gates retain precedence. Do not introduce or change commit parsers, release automation or publication behavior merely to adopt reference guidance. If shared guidance is unavailable, follow the local essentials and report material gaps. Reference reading is familiarization, not proof of native activation or improved agent behavior. Keep private resources within authorized access.
 
 ## Local engineering rules
 
@@ -44,7 +44,7 @@ This pilot consolidates local duplication and introduces pinned Skills reference
 
 Use sibling worktrees at `{repo}.worktrees/{slugified-branch}` (replace branch-name slashes with hyphens). Keep the main checkout at the repo root, never nest worktrees within it, and verify branch/path ownership before editing, committing or rebasing. Do not force changes over another checkout.
 
-Use cohesive PRs and meaningful commits, with scoped titles `tag(scope): gitmoji title` and intent-matched Gitmoji bullets for substantive commit bodies. Follow the applicable pinned Handbook commit/PR rules and local overrides until migration acceptance. Prefer rebase integration; no unauthorized commit, push, merge, publication, history rewrite or branch/worktree cleanup. Run the applicable checks and inspect `git status --short` before staging specific authorized files. Include sample CLI output when behavior changes and report actual verification, risks and required follow-ups.
+Use cohesive PRs and meaningful commits, with scoped titles `tag(scope): gitmoji title` and intent-matched Gitmoji bullets for substantive commit bodies. Follow the accepted Skills commit/PR reference rules and local overrides. Prefer rebase integration; no unauthorized commit, push, merge, publication, history rewrite or branch/worktree cleanup. Run the applicable checks and inspect `git status --short` before staging specific authorized files. Include sample CLI output when behavior changes and report actual verification, risks and required follow-ups.
 
 ## Commands and verification
 
