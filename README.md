@@ -483,9 +483,9 @@ Use `AGENTS.md` to keep coding agents aligned with this template's boundaries, c
 
 ## Shared engineering guidance
 
-[AGENTS.md](AGENTS.md) identifies the reviewed [Skills catalog](https://github.com/blazeshomida/skills/tree/1d525076719fd70bad64fe46b310c80ab00f9024/skills), relevant skill names, local requirements and offline essentials. Read the relevant source files directly or use a verified installed copy; installing a skill CLI is not required.
+[AGENTS.md](AGENTS.md) identifies the reviewed [Skills catalog](https://github.com/blazeshomida/skills/tree/1268008a2dbf7adb23b33672825ab3c1d9b71afe/skills), relevant skill names, local requirements and offline essentials. Read the relevant source files directly or use a verified installed copy; installing a skill CLI is not required.
 
-This is a migration pilot. Applicable [pinned Handbook standards](https://github.com/blazeshomida/handbook/tree/4d7eac23e1d3c2105b55efc93b594095e7638f08/standards) remain authoritative until the shared-policy transition is accepted.
+Skills provides the approved shared reference policy; local requirements, existing automation and verification gates remain authoritative.
 
 ## Toolchain compatibility
 
