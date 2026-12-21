@@ -16,10 +16,11 @@ Do not introduce CLI frameworks, interactive prompt frameworks, logging framewor
 
 ## Shared guidance
 
-Read relevant files from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/1268008a2dbf7adb23b33672825ab3c1d9b71afe/skills), not the entire catalog. Each skill starts at `skills/<name>/SKILL.md`; follow only pertinent local references. For ChatGPT and other connector-based agents, reading these files is sufficient familiarization, not native activation. For filesystem agents, use a verified installed copy of that revision or read the source directly. No skill installer, additional package or network access is mandatory for ordinary local work.
+Read relevant files from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/fd5b3a903756d6b0b769b248ded59d2a6dff287a/skills), not the entire catalog. Each skill starts at `skills/<name>/SKILL.md`; follow only pertinent local references. For ChatGPT and other connector-based agents, reading these files is sufficient familiarization, not native activation. For filesystem agents, use a verified installed copy of that revision or read the source directly. No skill installer, additional package or network access is mandatory for ordinary local work.
 
 | Task                                             | Relevant skills                              |
 | ------------------------------------------------ | -------------------------------------------- |
+| Planning and decisions                           | grilling, linear-planning                    |
 | Architecture, interfaces and naming              | software-design                              |
 | Runtime behavior, type modeling, safety          | javascript, typescript, code-safety          |
 | Comments, JSDoc and examples                     | code-documentation                           |
@@ -27,7 +28,7 @@ Read relevant files from [Skills at the reviewed revision](https://github.com/bl
 | Project setup, dependency changes and automation | project-setup, dependency-management, ci-cd  |
 | Git, worktrees, PRs                              | git-commit, git-worktree, pull-request       |
 
-Skills is the canonical reusable reference for the [reference-policy scope](https://github.com/blazeshomida/skills/blob/1268008a2dbf7adb23b33672825ab3c1d9b71afe/docs/migration/2026-12-14-authority-transition.md) approved on December 14, 2026. The pinned document records the reviewed proposal; the owner subsequently approved its first sixteen dispositions. Local requirements, explicit exceptions, existing release engines and actual verification/authorization gates retain precedence. Do not introduce or change commit parsers, release automation or publication behavior merely to adopt reference guidance. If shared guidance is unavailable, follow the local essentials and report material gaps. Reference reading is familiarization, not proof of native activation or improved agent behavior. Keep private resources within authorized access.
+Skills is the canonical reusable reference for the [reference-policy scope](https://github.com/blazeshomida/skills-private/blob/1268008a2dbf7adb23b33672825ab3c1d9b71afe/docs/migration/2026-12-14-authority-transition.md) approved on December 14, 2026. The pinned document records the reviewed proposal; the owner subsequently approved its first sixteen dispositions. Local requirements, explicit exceptions, existing release engines and actual verification/authorization gates retain precedence. Do not introduce or change commit parsers, release automation or publication behavior merely to adopt reference guidance. If shared guidance is unavailable, follow the local essentials and report material gaps. Reference reading is familiarization, not proof of native activation or improved agent behavior. Keep private resources within authorized access.
 
 ## Local engineering rules
 
