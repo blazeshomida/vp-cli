@@ -16,7 +16,7 @@ Do not introduce CLI frameworks, interactive prompt frameworks, logging framewor
 
 ## Shared guidance
 
-Read relevant files from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/802f52f43f7bf1d368e34d81d58e19c1db582c41/skills), not the entire catalog. Each skill starts at `skills/<name>/SKILL.md`; follow only pertinent local references. For ChatGPT and other connector-based agents, reading these files is sufficient familiarization, not native activation. For filesystem agents, use a verified installed copy of that revision or read the source directly. No skill installer, additional package or network access is mandatory for ordinary local work.
+Read relevant files from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/8ee7f5a5dc002128ae4e840c2270dc40761e2729/skills), not the entire catalog. Each skill starts at `skills/<name>/SKILL.md`; follow only pertinent local references. For ChatGPT and other connector-based agents, reading these files is sufficient familiarization, not native activation. For filesystem agents, use a verified installed copy of that revision or read the source directly. No skill installer, additional package or network access is mandatory for ordinary local work.
 
 | Task                                             | Relevant skills                              |
 | ------------------------------------------------ | -------------------------------------------- |
